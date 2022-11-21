@@ -6,6 +6,6 @@
 
 * Gráficamente es bastante amigable y los reportes HTML son fáciles de entender 
 
-* Las pruebas se ejecutan de forma rapida.
+* Las pruebas se ejecutan de forma rápida.
 
 # Desventajas
